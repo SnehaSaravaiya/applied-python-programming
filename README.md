@@ -5,4 +5,4 @@ A collection of industry-inspired Python engineering challenges demonstrating in
 
 | No. | Challenge | Problem Statement | Solution | Status |
 |---|---|---|---|---|
-| 001 | LLM Security Evaluator | [View Problem](./Problem Statement/001-problem-statement.md) | [View Code](./Solutions/001-Solutions.py) | In Progress |
+| 001 | LLM Security Evaluator | [View Problem](./Problem%20Statements/001-problem-statement.md) | [View Code](./Solutions/001-Solution.py) | In Progress |
